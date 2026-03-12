@@ -1,0 +1,14 @@
+C:\Users\Lab Simulacion 2\source\repos\Tiendavirtual\Tiendavirtual\bin\Debug\net8.0\Tiendavirtual.exe
+C:\Users\Lab Simulacion 2\source\repos\Tiendavirtual\Tiendavirtual\bin\Debug\net8.0\Tiendavirtual.deps.json
+C:\Users\Lab Simulacion 2\source\repos\Tiendavirtual\Tiendavirtual\bin\Debug\net8.0\Tiendavirtual.runtimeconfig.json
+C:\Users\Lab Simulacion 2\source\repos\Tiendavirtual\Tiendavirtual\bin\Debug\net8.0\Tiendavirtual.dll
+C:\Users\Lab Simulacion 2\source\repos\Tiendavirtual\Tiendavirtual\bin\Debug\net8.0\Tiendavirtual.pdb
+C:\Users\Lab Simulacion 2\source\repos\Tiendavirtual\Tiendavirtual\obj\Debug\net8.0\Tiendavirtual.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lab Simulacion 2\source\repos\Tiendavirtual\Tiendavirtual\obj\Debug\net8.0\Tiendavirtual.AssemblyInfoInputs.cache
+C:\Users\Lab Simulacion 2\source\repos\Tiendavirtual\Tiendavirtual\obj\Debug\net8.0\Tiendavirtual.AssemblyInfo.cs
+C:\Users\Lab Simulacion 2\source\repos\Tiendavirtual\Tiendavirtual\obj\Debug\net8.0\Tiendavirtual.csproj.CoreCompileInputs.cache
+C:\Users\Lab Simulacion 2\source\repos\Tiendavirtual\Tiendavirtual\obj\Debug\net8.0\Tiendavirtual.dll
+C:\Users\Lab Simulacion 2\source\repos\Tiendavirtual\Tiendavirtual\obj\Debug\net8.0\refint\Tiendavirtual.dll
+C:\Users\Lab Simulacion 2\source\repos\Tiendavirtual\Tiendavirtual\obj\Debug\net8.0\Tiendavirtual.pdb
+C:\Users\Lab Simulacion 2\source\repos\Tiendavirtual\Tiendavirtual\obj\Debug\net8.0\Tiendavirtual.genruntimeconfig.cache
+C:\Users\Lab Simulacion 2\source\repos\Tiendavirtual\Tiendavirtual\obj\Debug\net8.0\ref\Tiendavirtual.dll
